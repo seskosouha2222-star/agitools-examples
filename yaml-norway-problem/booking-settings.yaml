@@ -1,0 +1,12 @@
+# Fjord Cycle Hire booking settings (an invented shop)
+shop: Fjord Cycle Hire
+country: NO
+ships_to: [NO, SE, DK, FI]
+currency: NOK
+opens: 9:30
+closes: 17:45
+season_starts: 2027-04-01
+postcode: 0150
+settings_version: 010
+newsletter: on
+deposit_required: yes

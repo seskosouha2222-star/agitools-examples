@@ -1,0 +1,11 @@
+# outputs the examples create
+product-json-ld-from-csv/products json-ld/
+qr-labels-with-redirects/labels/
+__pycache__/
+*.pyc
+# never commit keys or local settings
+.env
+*.key
+*.pem
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+sku;name;image;price;currency;availability;url;brand
+HL-100;Espresso cup;https://shop.example/img/hl-100.jpg;12.50;EUR;in stock;https://shop.example/p/HL-100;Harbour Lane
+HL-101;Café au lait bowl;https://shop.example/img/hl-101.jpg;18,90;EUR;in stock;https://shop.example/p/HL-101;Harbour Lane
+HL-102;Tea pot "Łódź";https://shop.example/img/hl-102.jpg;;EUR;out of stock;https://shop.example/p/HL-102;Harbour Lane
